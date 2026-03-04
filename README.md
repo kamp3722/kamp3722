@@ -3,7 +3,7 @@
 
 - 📫 How to reach me **IG:_7.hyh**
 
-- 📄 Know about my experiences [playing badminton~](playing badminton~)
+- 🥵 my interested is playing badminton~
 
 - ⚡ Fun fact **i think i'm funny**
 
